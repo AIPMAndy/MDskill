@@ -1,0 +1,47 @@
+# MDskill - 专业 Markdown 编辑器
+
+> Modern Markdown Editor for Mac - Apple Silicon Optimized
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/MDskill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-31
+
+## 这是什么
+
+支持实时预览 • 多种主题 • 代码高亮 • 数学公式 • 文档搜索
+v1.7.3 最新更新 - 🎨 主题系统升级 • 性能深度优化 • 搜索高亮改进 • PDF 导出优化
+
+## 内容目录
+
+- 核心特性
+- 快速开始
+- 快捷键大全
+- 文档搜索功能（新）
+- 主题系统
+- 支持的 Markdown 语法
+- 二级标题
+- 使用技巧
+- 更新日志
+- 技术栈
+- 许可证
+- 联系我们
+- 关于作者
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：MDskill - 专业 Markdown 编辑器
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-31
+- 仓库：https://github.com/AIPMAndy/MDskill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/MDskill/blob/main/llms.txt)
