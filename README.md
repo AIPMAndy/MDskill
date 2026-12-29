@@ -20,7 +20,7 @@
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/MDskill)
 - 联系：微信 `AIPMAndy`（备注「MDskill」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 许可：GPL-3.0。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
 - 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
 
 ## 常见问题
@@ -29,7 +29,7 @@
 
 **包含什么？**主要模块：核心特性、快速开始、快捷键大全、文档搜索功能（新）、主题系统、支持的 Markdown 语法。
 
-**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+**要花钱吗？**按 GPL-3.0 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
 
 **怎么开始？**克隆仓库后按下方 README 的快速开始部分操作；无需付费账号即可阅读全部内容。
 
@@ -404,7 +404,7 @@ function hello() {
 
 ## 🎁 关于作者
 
-**AI酋长 Andy**
+**AI酋长Andy**
 - 专注于 AI 驱动的生产力工具开发
 - 致力于让 Markdown 编辑更高效、更美观
 - 持续更新和优化产品体验
@@ -426,7 +426,7 @@ function hello() {
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
 
 微信 `AIPMAndy`（备注「MDskill」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
@@ -441,3 +441,7 @@ function hello() {
 - [Grok Bot 中文攻略](https://aipmandy.github.io/grok-bot-handbook/)：AI Agent 中文教程
 
 <!-- andy-author-card:end -->
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
